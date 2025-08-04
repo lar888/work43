@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: #e9ecef;
+  color: #333333;
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+a {
+  text-decoration: none;
+  color: #007bff;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0056b3;
+}
+
+nav {
+  background-color: #007bff;
+  padding: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+}
+
+nav li {
+  margin: 0 1.5rem;
+}
+
+nav .link {
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+nav .active,
+nav .activeLink {
+  color: #ffdd57;
+  font-size: 2rem;
+  font-weight: bold;
+  text-decoration: underline;
+}
+h1 {
+  font-size: 4rem;
+  margin-bottom: 15rem;
+  color: #007bff;
+}
+
+div {
+  text-align: center;
+}
+
+div a {
+  color: #ffdd57;
+  margin: 0 1rem;
+  font-size: 2rem;
+}
+
+div a:hover {
+  color: #ffffff;
+}
